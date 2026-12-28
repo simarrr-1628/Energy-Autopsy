@@ -126,6 +126,6 @@ Model predictions are generated using appliance and environmental input features
 - Historical consumption tracking.
 - Improved prediction and recommendation capabilities.
 
-## Author
+## Creator
 
 Developed as a machine learning and full-stack development project.
