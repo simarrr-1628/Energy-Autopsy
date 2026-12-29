@@ -8,7 +8,7 @@ Energy Autopsy is a machine learning-based application that predicts energy cons
 
 Understanding the household energy consumption and identifying the factors contributing to excessive usage can be difficult. Traditional monitoring often provides readings without sufficient analysis of appliance-level inputs and environmental conditions.
 
-Energy Autopsy addresses this problem by providing an interactive interface for energy prediction, input analysis, and visualisation.
+The Energy Autopsy project addresses this problem by providing an interactive interface for energy prediction, input analysis, and visualisation.
 
 ## Key Features
 
